@@ -23,9 +23,12 @@ dotnet --list-sdks
 dotnet --list-runtimes
 ```
 
+
 * Tener instalado Visual Code: [Descargar Visual Code](https://code.visualstudio.com/download)
 
 * Tener instalado Visual Studio: [Descargar Visual Studio](https://visualstudio.microsoft.com/es/downloads/?cid=learn-onpage-download-install-visual-studio-page-cta)
+
+
 
 #### Pasos para la instalación de Entity Framework
 * Abrir una consola de comandos y ejecutar:
