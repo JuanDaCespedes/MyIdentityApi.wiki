@@ -123,4 +123,17 @@ public class UserController(IMediator mediator) : MyIdentityApiController
     }
 }
 ```
-* Al controlador de le inyecta la interfas **IMediator** para darle la comunicación con los comandos y manejadores de comandos. Tambien se le agrego el metodo CreateUser en donde se va a ejecutar el _Mediator_ para posrteriormente conectarlo con la funcionalidad **CRUD**
+* Al controlador de le inyecta la interfas **IMediator** para darle la comunicación con los comandos y manejadores de comandos. Tambien se le agrego el metodo CreateUser en donde se va a ejecutar el _Mediator_ para posrteriormente conectarlo con la funcionalidad **CRUD**.
+
+
+* A partir de este momento se puede ejecutar la app y usar **suagger** para probar el la exposición del _endpoint_ **create-user**:
+![image](https://github.com/JuanDaCespedes/MyIdentityApi/assets/76915299/983293d2-fcdc-4d65-b280-4cc03aef0c64)
+
+
+* La respues que se espera es un 200:
+![image](https://github.com/JuanDaCespedes/MyIdentityApi/assets/76915299/c4ceeae7-47cc-42eb-a019-5db266f74e47)
+
+
+
+* En la consola de ejecución se puede comprobar que se imprimieron los datos:
+![image](https://github.com/JuanDaCespedes/MyIdentityApi/assets/76915299/4d2e7990-29ec-40ff-bfaa-fc817abe6bf5)
