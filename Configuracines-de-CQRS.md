@@ -126,7 +126,7 @@ public class UserController(IMediator mediator) : MyIdentityApiController
 * Al controlador de le inyecta la interfas **IMediator** para darle la comunicación con los comandos y manejadores de comandos. Tambien se le agrego el metodo CreateUser en donde se va a ejecutar el _Mediator_ para posrteriormente conectarlo con la funcionalidad **CRUD**.
 
 
-* A partir de este momento se puede ejecutar la app y usar **suagger** para probar el la exposición del _endpoint_ **create-user**:
+* A partir de este momento se puede ejecutar la app y usar **swagger** para probar el la exposición del _endpoint_ **create-user**:
 ![image](https://github.com/JuanDaCespedes/MyIdentityApi/assets/76915299/983293d2-fcdc-4d65-b280-4cc03aef0c64)
 
 
