@@ -36,10 +36,28 @@ dotnet add package Microsoft.EntityFrameworkCore.Design
 * Ahora usando **Visual Studio**, **Visual Code**, **Rider**, etc:
 
 ### Crear una clase User dentro del proyecto de Domain /Aggregates/UserAggregate.
+* Esta clase hereda de IdentityUser en la cual vamos a agregar unos campos y un constructor:
+
 ```cs 
 public class User : IdentityUser
 {
-    public string DisplayName { get; set; }
+    public string FirstName { get; private set; } = null!;
+
+    public string LastName { get; private set; } = null!;
+    
+    public string CountryCodePhoneNumber { get; private set; } = null!;
+    
+    public User(string firstName, string lastName, string email, string phoneNumber, string countryCodePhoneNumber)
+    {
+        FirstName = firstName;
+        LastName = lastName;
+        UserName = $"{firstName} {lastName}";
+        NormalizedUserName = UserName.ToUpper();
+        Email = email;
+        NormalizedEmail = email.ToUpper();
+        PhoneNumber = phoneNumber;
+        CountryCodePhoneNumber = countryCodePhoneNumber;
+    }
 }
 ```
 
@@ -115,3 +133,9 @@ dotnet ef migrations add InitialCreate --project MyIdentityApi.Infrastructure --
 ```console
 dotnet ef database update --project MyIdentityApi.Infrastructure --startup-project MyIdentityApi.Api
 ```
+
+* Una vez se ejecute estos comando con exito la base de datos tendra sus respectivas tablas de **identity**
+* En la tabla _AspNetUsers_ se reflejara los campos que agregamos desde la clase **User**:
+
+
+![327636265-2195a3be-e688-4786-a207-0ce7777e0680](https://github.com/JuanDaCespedes/MyIdentityApi/assets/76915299/13a14465-6b1d-4c6a-9fc6-a25866449a69)
