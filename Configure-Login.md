@@ -44,9 +44,14 @@ public static void AddConfigurationDapper(this IServiceCollection services, ICon
             new NpgsqlConnection(configuration.GetConnectionString("DefaultConnection")));
     }
 ```
-* Agregamos el metodo en **Program**:
+* Agregamos el metodo en **Program**, tambien agregamos la autenticación y autorización:
 ```cs
 builder.Services.AddConfigurationDapper(builder.Configuration);
+
+
+//
+app.UseAuthentication();
+app.UseAuthorization();
 ```
 
 ## Estructura para el login
